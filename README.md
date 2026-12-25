@@ -16,7 +16,7 @@ Welcome to Soulslike Weaponry, a mod that started with me wondering how fun it w
 
 The mod adds 60+ legendary weapons and plenty of new armor sets, all with new and unique abilities! You can test them out against the new challenging boss fights which will reward you with Lord Souls, the items you need to create most of the weapons. If you ever felt like the weapons Minecraft provides aren’t enough and want cool new boss fights, then this mod is for you.
 
-The wiki here may not be up-to-date, but the mod supports recipe mods like Roughly Enough Items, so I suggest installing that while you're at it. **You can download the mod on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry) or [Modrinth](https://modrinth.com/mod/mariums-soulslike-weaponry), any other place is not safe.**
+**The official mod (for older Minecraft versions) is on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mariums-soulslike-weaponry) and [Modrinth](https://modrinth.com/mod/mariums-soulslike-weaponry). Download this unofficial 26.3 port only from this repo or its own CurseForge page.**
 
 The mod is highly configurable, you can always edit boss & weapon attributes, such as damage, cooldowns, and so on.
 The config folder is named `soulsweapons` and will contain all the config files you need, with the main one being `soulsweapons.json`.
