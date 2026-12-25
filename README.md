@@ -1,4 +1,14 @@
 <p style="text-align: center;">
+
+> ⚠️ **UNOFFICIAL PORT to Minecraft 26.3**
+>
+> This is not the official mod. The original is [Soulslike Weaponry](https://github.com/mariumbacchus/Soulslike-Weaponry) by **mariumbacchus**, and this port is shared with [the author's permission](https://github.com/mariumbacchus/Soulslike-Weaponry/issues/351).
+>
+> It was made with the help of AI (Claude Code) and may contain bugs. **Report bugs here, not to the original author.** This port will be removed once an official version is released.
+
+---
+
+*Original README below:*
     <img src="https://i.imgur.com/IYq2Xse.png" alt="Logo"/>
 </p>
 
